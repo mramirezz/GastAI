@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+data/gastos.csv
+.venv/
+*.egg-info/
+dist/
+build/
+data/charts/
